@@ -1,0 +1,616 @@
+{
+  "app": {
+    "name": "سر وقت",
+    "tagline": "نوبتت رو بگیر، سر وقت برس"
+  },
+  "common": {
+    "notifications": "اعلان‌ها",
+    "back": "بازگشت",
+    "close": "بستن",
+    "viewAll": "مشاهده همه",
+    "save": "ذخیره تغییرات",
+    "cancel": "انصراف",
+    "delete": "حذف",
+    "edit": "ویرایش",
+    "add": "افزودن",
+    "confirm": "تأیید",
+    "retry": "تلاش مجدد",
+    "search": "جستجو",
+    "all": "همه",
+    "active": "فعال",
+    "inactive": "غیرفعال",
+    "optional": "اختیاری",
+    "required": "اجباری",
+    "price": "{amount} تومان",
+    "currency": "تومان",
+    "free": "رایگان",
+    "minutes": "{count} دقیقه",
+    "days": "{count} روز",
+    "distance": "{value} کیلومتر",
+    "ratingWithReviews": "{rating} ({count} نظر)",
+    "ratingLabel": "امتیاز {rating}",
+    "addFavorite": "افزودن به علاقه‌مندی‌ها",
+    "removeFavorite": "حذف از علاقه‌مندی‌ها",
+    "share": "اشتراک‌گذاری",
+    "shareCopied": "لینک صفحه کسب‌وکار کپی شد.",
+    "verified": "کسب‌وکار تأییدشده",
+    "separator": "، ",
+    "todayAt": "امروز - {date}",
+    "today": "امروز",
+    "tomorrow": "فردا",
+    "personCount": "{count} نفر",
+    "percentValue": "{value}",
+    "savedSuccess": "تغییرات با موفقیت ذخیره شد."
+  },
+  "states": {
+    "loading": "در حال بارگذاری…",
+    "errorTitle": "خطا در دریافت اطلاعات",
+    "errorSubtitle": "لطفاً اتصال خود را بررسی کرده و دوباره تلاش کنید.",
+    "emptyTitle": "موردی یافت نشد",
+    "emptySubtitle": "با تغییر فیلترها یا جستجوی عبارت دیگر دوباره بررسی کنید.",
+    "clearFilters": "پاک کردن فیلترها"
+  },
+  "weekdays": {
+    "d0": "شنبه",
+    "d1": "یک‌شنبه",
+    "d2": "دوشنبه",
+    "d3": "سه‌شنبه",
+    "d4": "چهارشنبه",
+    "d5": "پنج‌شنبه",
+    "d6": "جمعه"
+  },
+  "auth": {
+    "title": "ورود به سر وقت",
+    "subtitle": "نوبت‌دهی آنلاین برای مشتریان، کسب‌وکارها و همکاران",
+    "phoneLabel": "شماره موبایل",
+    "phonePlaceholder": "۰۹۱۲۳۴۵۶۷۸۹",
+    "phoneInvalid": "شماره موبایل باید با ۰۹ شروع شود و ۱۱ رقم باشد.",
+    "roleLabel": "نوع ورود",
+    "roles": {
+      "customer": "مشتری",
+      "business": "کسب‌وکار",
+      "staff": "همکار",
+      "admin": "ادمین"
+    },
+    "modeOtp": "کد یک‌بارمصرف",
+    "modePassword": "رمز عبور",
+    "passwordLabel": "رمز عبور",
+    "passwordPlaceholder": "رمز عبور خود را وارد کنید",
+    "passwordInvalid": "رمز عبور نادرست است یا برای این شماره ثبت نشده است.",
+    "sendOtp": "دریافت کد تأیید",
+    "loginWithPassword": "ورود با رمز عبور",
+    "otpTitle": "تأیید شماره موبایل",
+    "otpSubtitle": "کد ۴ رقمی ارسال‌شده به {phone} را وارد کنید.",
+    "otpHint": "کد آزمایشی ثابت: ۱۲۳۴",
+    "otpLabel": "کد تأیید",
+    "otpInvalid": "کد واردشده نادرست است. کد آزمایشی ۱۲۳۴ است.",
+    "verifyOtp": "تأیید و ورود",
+    "resendOtp": "ارسال مجدد کد",
+    "resendIn": "ارسال مجدد تا {seconds} ثانیه دیگر",
+    "editPhone": "ویرایش شماره",
+    "quickFillTitle": "ورود سریع آزمایشی",
+    "quickFill": {
+      "customer": "مشتری (سارا)",
+      "business": "کسب‌وکار (آریا)",
+      "staff": "همکار (نازنین)",
+      "newBusiness": "ثبت کسب‌وکار جدید",
+      "admin": "ادمین پلتفرم"
+    }
+  },
+  "home": {
+    "city": "شهر: {city}",
+    "hero": {
+      "line1": "نوبتت رو بگیر،",
+      "accent": "سر وقت",
+      "rest": "برس",
+      "subtitle": "سریع، راحت، مطمئن"
+    },
+    "searchPlaceholder": "جستجو در کسب‌وکارها و خدمات…",
+    "categories": "دسته‌بندی‌ها",
+    "promo": {
+      "title": "تا {percent} تخفیف",
+      "action": "مشاهده پیشنهادها"
+    },
+    "nearby": "کسب‌وکارهای نزدیک",
+    "topRated": "بهترین‌های {city}",
+    "emptyCityTitle": "کسب‌وکاری در این محدوده نیست",
+    "emptyCitySubtitle": "محله یا شهر دیگری را انتخاب کنید تا کسب‌وکارهای فعال نمایش داده شوند.",
+    "changeLocation": "تغییر شهر و محله",
+    "nav": {
+      "label": "ناوبری اصلی",
+      "home": "خانه",
+      "search": "جستجو",
+      "appointments": "نوبت‌های من",
+      "favorites": "علاقه‌مندی‌ها",
+      "profile": "پروفایل"
+    }
+  },
+  "cityPicker": {
+    "title": "انتخاب شهر و محله",
+    "subtitle": "کسب‌وکارها بر اساس شهر و محله انتخابی شما نمایش داده می‌شوند.",
+    "cityLabel": "شهر",
+    "neighborhoodLabel": "محله",
+    "allNeighborhoods": "همه محله‌های {city}",
+    "apply": "اعمال محدوده"
+  },
+  "search": {
+    "title": "جستجو و کشف",
+    "placeholder": "نام کسب‌وکار، خدمت یا محله…",
+    "sortLabel": "مرتب‌سازی",
+    "sortNearest": "نزدیک‌ترین",
+    "sortTopRated": "بهترین امتیاز",
+    "sortReviews": "بیشترین نظر",
+    "sortCheapest": "ارزان‌ترین",
+    "neighborhoodFilter": "محله",
+    "resultsCount": "{count} کسب‌وکار در {city}",
+    "resultsAll": "{count} کسب‌وکار",
+    "emptyTitle": "نتیجه‌ای پیدا نشد",
+    "emptySubtitle": "کسب‌وکار یا خدمتی با این مشخصات در شهر انتخابی یافت نشد.",
+    "filter": "فیلترها",
+    "filterTitle": "فیلتر نتایج",
+    "apply": "اعمال ({count})",
+    "clearAll": "پاک کردن همه",
+    "activeFilters": "فیلترهای فعال",
+    "distance": "حداکثر فاصله",
+    "chipDistance": "تا {value} کیلومتر",
+    "minRating": "حداقل امتیاز",
+    "chipRating": "امتیاز {value} به بالا",
+    "priceMin": "حداقل قیمت (تومان)",
+    "priceMax": "حداکثر قیمت (تومان)",
+    "chipPrice": "{min} تا {max}",
+    "chipPriceMin": "از {amount}",
+    "chipPriceMax": "تا {amount}",
+    "openNow": "باز در حال حاضر",
+    "availability": "دارای وقت خالی",
+    "availabilityDay": "روز مراجعه",
+    "chipAvailable": "وقت خالی {date}",
+    "onlineBooking": "رزرو آنلاین",
+    "depositLabel": "نحوه پرداخت",
+    "depositAny": "مهم نیست",
+    "depositRequired": "با بیعانه",
+    "depositFree": "بدون بیعانه",
+    "amenitiesLabel": "امکانات",
+    "any": "بدون محدودیت",
+    "anyCity": "همه شهرها",
+    "anyNeighborhood": "همه محله‌ها",
+    "noResults": "نتیجه‌ای با این فیلترها پیدا نشد",
+    "noResultsHint": "یکی از فیلترها را بردارید تا کسب‌وکار بیشتری ببینید."
+  },
+  "offers": {
+    "title": "پیشنهادها و کمپین‌ها",
+    "subtitle": "تخفیف‌های فعال سر وقت با ظرفیت محدود",
+    "codeLabel": "کد تخفیف:",
+    "copied": "کد تخفیف {code} کپی شد.",
+    "remaining": "{remaining} از {total} ظرفیت باقی‌مانده",
+    "full": "ظرفیت تکمیل شد",
+    "bookWithOffer": "انتخاب کسب‌وکار و رزرو",
+    "emptyTitle": "کمپین فعالی وجود ندارد",
+    "emptySubtitle": "به‌زودی پیشنهادهای جدیدی اضافه خواهد شد."
+  },
+  "business": {
+    "imageCounter": "{current}/{total}",
+    "open": "باز است",
+    "closed": "بسته است",
+    "tabs": {
+      "label": "بخش‌های صفحه",
+      "services": "خدمات",
+      "reviews": "نظرات ({count})",
+      "info": "اطلاعات"
+    },
+    "allServices": "مشاهده همه خدمات ({count} مورد)",
+    "lessServices": "نمایش کمتر",
+    "emptyServicesTitle": "خدمتی ثبت نشده است",
+    "emptyServicesSubtitle": "این کسب‌وکار هنوز خدمتی برای رزرو آنلاین تعریف نکرده است.",
+    "about": "درباره کسب‌وکار",
+    "amenitiesTitle": "امکانات",
+    "amenities": {
+      "online_booking": "رزرو آنلاین",
+      "card_payment": "پرداخت کارت",
+      "refreshments": "پذیرایی",
+      "wifi": "وای‌فای",
+      "parking": "پارکینگ"
+    },
+    "book": "رزرو نوبت",
+    "reviews": {
+      "summary": "امتیاز {rating} از ۵ بر اساس {count} نظر",
+      "addBtn": "ثبت نظر جدید",
+      "ratingLabel": "امتیاز شما",
+      "commentLabel": "متن نظر",
+      "commentPlaceholder": "تجربه خود را از کیفیت خدمات و زمان‌بندی بنویسید…",
+      "commentRequired": "لطفاً متن نظر را بنویسید.",
+      "submit": "ثبت نظر",
+      "submitted": "نظر شما برای بررسی ثبت شد.",
+      "emptyTitle": "هنوز نظری ثبت نشده است",
+      "emptySubtitle": "اولین نفری باشید که تجربه خود را به اشتراک می‌گذارد."
+    },
+    "info": {
+      "location": "موقعیت و آدرس",
+      "schedule": "ساعات کاری هفته",
+      "closedDay": "تعطیل",
+      "staffTitle": "تیم و همکاران",
+      "paymentPolicyTitle": "شرایط پرداخت",
+      "policies": {
+        "none": "پرداخت در محل (بدون پیش‌پرداخت)",
+        "deposit": "پرداخت {percent} بیعانه هنگام رزرو",
+        "full": "پرداخت کامل آنلاین هنگام رزرو"
+      }
+    }
+  },
+  "booking": {
+    "title": "رزرو نوبت",
+    "steps": {
+      "service": "انتخاب خدمت",
+      "datetime": "روز، ساعت و همکار",
+      "confirm": "تأیید و پرداخت"
+    },
+    "selectService": "خدمت مورد نظر را انتخاب کنید",
+    "selectStaff": "انتخاب همکار",
+    "anyStaff": "اولین همکار آزاد",
+    "selectDay": "انتخاب روز",
+    "selectTime": "انتخاب ساعت",
+    "noSlotsTitle": "زمان خالی در این روز نیست",
+    "noSlotsSubtitle": "روز یا همکار دیگری را انتخاب کنید.",
+    "slotBusy": "تکمیل",
+    "promoLabel": "کد تخفیف (اختیاری)",
+    "promoPlaceholder": "مثلاً SARVAGHT50",
+    "applyPromo": "اعمال کد",
+    "removePromo": "حذف کد",
+    "promoApplied": "کد تخفیف {percent} اعمال شد.",
+    "promoInvalid": "کد تخفیف معتبر نیست یا ظرفیت آن تکمیل شده است.",
+    "summaryTitle": "جزئیات رزرو",
+    "servicePrice": "هزینه خدمت",
+    "discount": "تخفیف کمپین",
+    "payableNow": "مبلغ قابل پرداخت اکنون",
+    "payableOnSite": "باقیمانده در محل",
+    "autoConfirmNote": "نوبت شما بلافاصله پس از ثبت به‌صورت خودکار قطعی می‌شود.",
+    "notesLabel": "توضیحات برای کسب‌وکار",
+    "notesPlaceholder": "اگر نکته خاصی دارید بنویسید…",
+    "next": "مرحله بعد",
+    "prev": "مرحله قبل",
+    "confirmFree": "تأیید و ثبت نهایی نوبت",
+    "confirmPay": "پرداخت {amount} و ثبت نوبت",
+    "conflictError": "این ساعت هم‌اکنون پر شده است؛ لطفاً زمان دیگری انتخاب کنید.",
+    "successTitle": "نوبت شما قطعی شد!",
+    "successSubtitle": "نوبت با کد پیگیری {code} ثبت شد و به کسب‌وکار اطلاع‌رسانی گردید.",
+    "viewMyAppointments": "مشاهده نوبت‌های من",
+    "backToHome": "بازگشت به خانه"
+  },
+  "appointments": {
+    "title": "نوبت‌های من",
+    "tabs": {
+      "upcoming": "پیش‌رو",
+      "past": "گذشته و لغوشده"
+    },
+    "emptyUpcomingTitle": "نوبت فعالی ندارید",
+    "emptyUpcomingSubtitle": "از صفحه اصلی کسب‌وکار مورد علاقه خود را پیدا کنید و نوبت بگیرید.",
+    "emptyPastTitle": "سابقه‌ای ثبت نشده است",
+    "emptyPastSubtitle": "پس از انجام نوبت‌ها، سوابق شما اینجا نمایش داده می‌شود.",
+    "findBusiness": "جستجوی کسب‌وکار",
+    "cancelBtn": "لغو نوبت",
+    "cancelConfirm": "آیا از لغو این نوبت مطمئن هستید؟",
+    "cancelledDone": "نوبت لغو شد.",
+    "reviewBtn": "ثبت نظر",
+    "reviewedBadge": "نظر ثبت‌شده",
+    "withStaff": "با {name}",
+    "paidAmount": "پرداخت‌شده: {amount}",
+    "payAtVenue": "پرداخت در محل"
+  },
+  "favorites": {
+    "title": "علاقه‌مندی‌ها",
+    "emptyTitle": "لیست علاقه‌مندی‌ها خالی است",
+    "emptySubtitle": "با لمس آیکون قلب روی هر کسب‌وکار، آن را اینجا ذخیره کنید.",
+    "explore": "کشف کسب‌وکارها"
+  },
+  "profile": {
+    "title": "پروفایل کاربری",
+    "sections": {
+      "activity": "فعالیت",
+      "account": "حساب کاربری",
+      "app": "برنامه"
+    },
+    "rows": {
+      "favorites": "نشان‌شده‌ها",
+      "myReviews": "نظرات من",
+      "password": "رمز عبور",
+      "theme": "تم",
+      "support": "پشتیبانی",
+      "about": "درباره سر وقت"
+    },
+    "values": {
+      "count": "{count} مورد",
+      "unread": "{count} جدید",
+      "passwordOn": "فعال",
+      "passwordOff": "تنظیم نشده",
+      "light": "روشن",
+      "dark": "تیره",
+      "noLocation": "تنظیم نشده"
+    },
+    "supportTitle": "پشتیبانی سر وقت",
+    "supportBody": "برای پیگیری رزرو، پرداخت یا هر پیشنهاد و انتقادی با تیم پشتیبانی در تماس باشید.",
+    "supportHours": "هر روز از ۸ تا ۲۲",
+    "supportPhone": "۰۲۱-۹۱۰۰۱۲۳۴",
+    "supportEmail": "help@sarvaght.ir",
+    "aboutTitle": "درباره سر وقت",
+    "aboutBody": "سر وقت سرویس رزرو آنلاین نوبت برای سالن‌ها، مراکز سلامت، باشگاه‌ها و خدمات خودرو است؛ با تأیید فوری نوبت، اطلاع‌رسانی دقیق و پرداخت شفاف.",
+    "aboutVersion": "نسخه ۱٫۰٫۰",
+    "editProfile": "ویرایش مشخصات و آواتار",
+    "nameLabel": "نام و نام خانوادگی",
+    "avatarLabel": "انتخاب تصویر پروفایل",
+    "addressSection": "موقعیت و آدرس من",
+    "addressLabel": "آدرس متنی",
+    "addressPlaceholder": "خیابان، کوچه، پلاک…",
+    "mapHint": "برای تنظیم دقیق محدوده روی نقشه لمس کنید",
+    "myReviewsTitle": "نظرات من ({count})",
+    "emptyReviewsTitle": "هنوز نظری ثبت نکرده‌اید",
+    "emptyReviewsSubtitle": "پس از دریافت خدمات می‌توانید نظر خود را ثبت کنید.",
+    "securityTitle": "امنیت و ورود با رمز عبور",
+    "passwordSetHint": "رمز عبور فعال است؛ هنگام ورود می‌توانید با رمز عبور وارد شوید.",
+    "passwordUnsetHint": "در حال حاضر فقط با کد یک‌بارمصرف وارد می‌شوید.",
+    "newPasswordLabel": "رمز عبور جدید",
+    "newPasswordPlaceholder": "حداقل ۴ کاراکتر",
+    "savePassword": "ثبت رمز عبور",
+    "passwordSaved": "رمز عبور با موفقیت تنظیم شد.",
+    "passwordTooShort": "رمز عبور باید حداقل ۴ کاراکتر باشد.",
+    "themeLabel": "تم ظاهری",
+    "themeLight": "روشن",
+    "themeDark": "تیره",
+    "businessModeTitle": "پنل کسب‌وکار سر وقت",
+    "openBusinessPanel": "ورود به پنل مدیریت کسب‌وکار",
+    "createBusiness": "ثبت کسب‌وکار جدید",
+    "logout": "خروج از حساب کاربری"
+  },
+  "manage": {
+    "title": "مدیریت کسب‌وکار",
+    "staffTitle": "میز کار همکار",
+    "status": {
+      "active": "فعال",
+      "inactive": "غیرفعال"
+    },
+    "income": {
+      "title": "درآمد این ماه",
+      "growth": "{percent} رشد نسبت به ماه قبل",
+      "chart": "نمودار درآمد ماه‌های اخیر"
+    },
+    "quick": {
+      "label": "دسترسی سریع",
+      "services": "خدمات",
+      "schedule": "زمان‌بندی",
+      "staff": "همکاران",
+      "payments": "پرداخت‌ها",
+      "myAppointments": "نوبت‌های من",
+      "manualBooking": "ثبت دستی"
+    },
+    "today": {
+      "title": "نوبت‌های امروز",
+      "staffTitle": "نوبت‌های امروز من",
+      "total": "مشتری امروز",
+      "pending": "در انتظار",
+      "completed": "تکمیل‌شده",
+      "cancelled": "لغوشده"
+    },
+    "upgrade": {
+      "title": "ارتقای کسب‌وکار",
+      "subtitle": "با خرید پکیج ویژه، امکانات بیشتری دریافت کنید.",
+      "action": "مشاهده پکیج‌ها",
+      "activePackage": "پکیج فعال: {name}"
+    },
+    "latest": "آخرین نوبت‌ها",
+    "emptyAppointmentsTitle": "نوبتی در این فیلتر نیست",
+    "emptyAppointmentsSubtitle": "می‌توانید برای مشتریان حضوری یا تلفنی به‌صورت دستی نوبت ثبت کنید.",
+    "appointmentStatus": {
+      "in_progress": "در حال انجام",
+      "confirmed": "تأیید شده",
+      "completed": "تکمیل‌شده",
+      "cancelled": "لغوشده"
+    },
+    "source": {
+      "online": "آنلاین",
+      "manual": "ثبت دستی"
+    },
+    "actions": {
+      "start": "شروع انجام",
+      "complete": "تکمیل شد",
+      "cancel": "لغو نوبت",
+      "updated": "وضعیت نوبت به‌روزرسانی شد."
+    },
+    "staffLimitedBanner": "دسترسی ثبت یا ویرایش نوبت برای شما توسط مدیر محدود شده است.",
+    "nav": {
+      "label": "ناوبری کسب‌وکار",
+      "home": "خانه",
+      "appointments": "نوبت‌ها",
+      "customers": "مشتریان",
+      "finance": "مالی",
+      "settings": "تنظیمات"
+    },
+    "appointmentsPage": {
+      "title": "مدیریت نوبت‌ها",
+      "addManual": "ثبت نوبت دستی",
+      "filterAll": "همه",
+      "filterToday": "امروز",
+      "customerPhone": "تماس: {phone}"
+    },
+    "manualBooking": {
+      "title": "ثبت دستی نوبت",
+      "subtitle": "برای مشتریان تلفنی یا حضوری با بررسی خودکار تداخل زمانی",
+      "customerName": "نام مشتری",
+      "customerNamePlaceholder": "مثلاً سمیرا کریمی",
+      "customerPhone": "شماره تماس مشتری",
+      "service": "خدمت",
+      "staff": "همکار",
+      "day": "تاریخ",
+      "time": "ساعت",
+      "submit": "ثبت قطعی نوبت",
+      "success": "نوبت دستی با موفقیت ثبت شد.",
+      "validationError": "نام مشتری، خدمت و ساعت معتبر را وارد کنید."
+    },
+    "servicesPage": {
+      "title": "مدیریت خدمات",
+      "addBtn": "افزودن خدمت جدید",
+      "editTitle": "ویرایش خدمت",
+      "nameLabel": "عنوان خدمت",
+      "namePlaceholder": "مثلاً فیشیال صورت",
+      "durationLabel": "مدت زمان (دقیقه)",
+      "priceLabel": "قیمت (تومان)",
+      "activeLabel": "فعال برای رزرو آنلاین",
+      "emptyTitle": "خدمتی تعریف نشده است",
+      "emptySubtitle": "اولین خدمت کسب‌وکار خود را اضافه کنید."
+    },
+    "schedulePage": {
+      "title": "تنظیم زمان‌بندی",
+      "staffTitle": "برنامه کاری من",
+      "intervalLabel": "فاصله زمانی اسلات‌ها (دقیقه)",
+      "openDay": "روز کاری",
+      "startTime": "شروع",
+      "endTime": "پایان",
+      "breakWindow": "ساعت استراحت (اختیاری)"
+    },
+    "staffPage": {
+      "title": "مدیریت همکاران",
+      "addBtn": "افزودن همکار جدید",
+      "nameLabel": "نام همکار",
+      "namePlaceholder": "مثلاً مونا حسینی",
+      "roleLabel": "تخصص / سمت",
+      "rolePlaceholder": "مثلاً متخصص رنگ مو",
+      "phoneLabel": "شماره موبایل",
+      "permissionLabel": "اجازه ثبت و مدیریت نوبت‌های شخصی",
+      "permissionOn": "دسترسی نوبت‌دهی فعال",
+      "permissionOff": "فقط مشاهده نوبت‌ها",
+      "servicesLabel": "خدمات قابل ارائه",
+      "emptyTitle": "همکاری ثبت نشده است",
+      "emptySubtitle": "با افزودن همکاران، مشتریان می‌توانند هنگام رزرو متخصص را انتخاب کنند."
+    },
+    "customersPage": {
+      "title": "مشتریان",
+      "visits": "{count} نوبت",
+      "totalSpent": "مجموع: {amount}",
+      "bookAgain": "نوبت جدید",
+      "emptyTitle": "مشتری‌ای ثبت نشده است",
+      "emptySubtitle": "با اولین رزرو آنلاین یا دستی، لیست مشتریان ساخته می‌شود."
+    },
+    "financePage": {
+      "title": "گزارش مالی و پرداخت",
+      "billingModelLabel": "مدل مالی فعلی:",
+      "commissionModel": "کمیسیون {percent} از بیعانه",
+      "packageModel": "اشتراک فعال ({name})",
+      "policyTitle": "تنظیمات پرداخت رزرو آنلاین",
+      "policyNone": "بدون پیش‌پرداخت",
+      "policyDeposit": "بیعانه آنلاین",
+      "policyFull": "پرداخت کامل",
+      "depositPercentLabel": "درصد بیعانه",
+      "paymentsTitle": "پرداخت‌های اخیر",
+      "netAmount": "سهم کسب‌وکار: {amount}",
+      "feeAmount": "کارمزد سر وقت: {amount}",
+      "emptyTitle": "تراکنش مالی ثبت نشده است",
+      "emptySubtitle": "پس از ثبت نوبت با پرداخت یا خرید پکیج، تراکنش‌ها اینجا نمایش داده می‌شوند."
+    },
+    "packagesPage": {
+      "title": "پکیج‌ها و اشتراک",
+      "currentStatus": "وضعیت فعلی کسب‌وکار",
+      "noPackage": "پکیج فعالی ندارید (در حال حاضر مدل کمیسیون {percent} فعال است)",
+      "activeUntil": "پکیج {name} فعال است",
+      "activateBtn": "خرید و فعال‌سازی پکیج",
+      "activeBtn": "پکیج فعلی شما",
+      "activatedToast": "پکیج {name} با موفقیت فعال شد.",
+      "emptyTitle": "پکیجی تعریف نشده است",
+      "emptySubtitle": "ادمین هنوز پکیجی منتشر نکرده است."
+    },
+    "settingsPage": {
+      "title": "تنظیمات کسب‌وکار",
+      "editInfoBtn": "ویرایش اطلاعات و منطقه کسب‌وکار",
+      "createNewBtn": "ثبت کسب‌وکار جدید",
+      "switchBusiness": "تغییر کسب‌وکار فعال",
+      "switchToCustomer": "ورود به بخش مشتری",
+      "logout": "خروج از حساب"
+    },
+    "onboarding": {
+      "title": "راه‌اندازی کسب‌وکار",
+      "editTitle": "ویرایش اطلاعات کسب‌وکار",
+      "subtitle": "مشخصات، دسته‌بندی و موقعیت دقیق جغرافیایی را وارد کنید.",
+      "nameLabel": "نام کسب‌وکار",
+      "namePlaceholder": "مثلاً سالن زیبایی رز",
+      "categoryLabel": "دسته‌بندی",
+      "aboutLabel": "توضیحات کوتاه",
+      "aboutPlaceholder": "معرفی خدمات و تیم شما…",
+      "provinceLabel": "استان (اجباری)",
+      "cityLabel": "شهر (اجباری)",
+      "neighborhoodLabel": "محله (اجباری)",
+      "selectPlaceholder": "انتخاب کنید…",
+      "addressLabel": "آدرس دقیق متنی",
+      "addressPlaceholder": "خیابان، کوچه، پلاک…",
+      "mapLabel": "موقعیت روی نقشه",
+      "policyLabel": "نحوه دریافت هزینه هنگام رزرو",
+      "submitCreate": "ایجاد و ورود به پنل مدیریت",
+      "submitSave": "ذخیره اطلاعات کسب‌وکار",
+      "requiredError": "لطفاً نام، استان، شهر، محله و آدرس را کامل وارد کنید."
+    }
+  },
+  "notifications": {
+    "title": "اعلان‌ها",
+    "markAllRead": "خواندن همه",
+    "emptyTitle": "اعلان جدیدی ندارید",
+    "emptySubtitle": "رویدادهای رزرو، تغییر وضعیت و تخفیف‌ها اینجا نمایش داده می‌شوند.",
+    "events": {
+      "booking_created": {
+        "customerTitle": "رزرو نوبت قطعی شد",
+        "customerBody": "نوبت شما در {business} برای {date} ساعت {time} قطعی شد.",
+        "businessTitle": "رزرو جدید ثبت شد",
+        "businessBody": "{customer} برای {service} در {date} ساعت {time} نوبت گرفت.",
+        "staffTitle": "نوبت جدید برای شما",
+        "staffBody": "{customer} برای {service} ساعت {time} ({date}) با شما نوبت دارد."
+      },
+      "booking_status_changed": {
+        "customerTitle": "تغییر وضعیت نوبت",
+        "customerBody": "وضعیت نوبت شما در {business} به «{status}» تغییر کرد.",
+        "businessTitle": "به‌روزرسانی وضعیت نوبت",
+        "businessBody": "نوبت {customer} ({service}) به وضعیت «{status}» تغییر یافت."
+      },
+      "booking_cancelled": {
+        "customerTitle": "نوبت لغو شد",
+        "customerBody": "نوبت شما در {business} برای ساعت {time} لغو شد.",
+        "businessTitle": "لغو نوبت",
+        "businessBody": "نوبت {customer} برای {service} ({date} ساعت {time}) لغو شد.",
+        "staffTitle": "لغو نوبت",
+        "staffBody": "نوبت {customer} در ساعت {time} لغو شد."
+      },
+      "review_created": {
+        "businessTitle": "نظر جدید ثبت شد",
+        "businessBody": "{customer} امتیاز {rating} برای {business} ثبت کرد."
+      },
+      "package_activated": {
+        "adminTitle": "فعال‌سازی پکیج کسب‌وکار",
+        "adminBody": "{business} پکیج {package} را به مبلغ {amount} فعال کرد.",
+        "businessTitle": "پکیج اشتراک فعال شد",
+        "businessBody": "پکیج {package} برای {business} فعال شد."
+      },
+      "campaign_used": {
+        "adminTitle": "استفاده از کمپین تخفیف",
+        "adminBody": "کد {code} در رزرو {business} استفاده شد ({used}/{max})."
+      }
+    }
+  },
+  "preview": {
+    "label": "کنترل توسعه",
+    "open": "باز کردن پنل توسعه",
+    "close": "بستن",
+    "roleTitle": "نقش فعال",
+    "roles": {
+      "customer": "مشتری",
+      "business": "کسب‌وکار",
+      "staff": "همکار",
+      "admin": "ادمین"
+    },
+    "authScreen": "صفحه ورود (OTP)",
+    "cityTitle": "شهر مشتری",
+    "listStateTitle": "شبیه‌سازی لیست‌ها",
+    "listStates": {
+      "normal": "عادی",
+      "loading": "در حال بارگذاری",
+      "error": "خطا"
+    },
+    "themeTitle": "ظاهر",
+    "dark": "حالت تیره",
+    "light": "حالت روشن",
+    "resetData": "بازنشانی داده‌ها",
+    "resetDone": "داده‌ها به حالت اولیه بازگشت."
+  }
+}
